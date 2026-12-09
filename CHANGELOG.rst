@@ -2,6 +2,16 @@
 Changelog for package dynamixel_hardware_interface
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+1.5.4 (2026-12-08)
+------------------
+* Added support for HX5-D20 rev3 tactile sensor
+* Contributors: Hyunwoo Nam
+
+1.5.3 (2026-11-02)
+------------------
+* Added support for the MRE16-S14-T encoder
+* Contributors: Wonho Yun
+
 1.5.2 (2026-02-04)
 ------------------
 * Added xm335_t323 model file
